@@ -1,0 +1,4 @@
+model,cv_auc_mean,cv_auc_sd,cv_recall_mean,cv_balanced_accuracy_mean
+Logistic regression,0.995769,0.004666,0.952941,0.969453
+Random forest,0.988854,0.006954,0.935294,0.957121
+Majority baseline,0.500000,0.000000,0.000000,0.500000
