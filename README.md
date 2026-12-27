@@ -56,3 +56,45 @@ The selected logistic regression achieved holdout accuracy of 96.49%, malignant 
 ## Development status and attribution
 
 The initial implementation, reference results and documentation were created with ChatGPT assistance. The portfolio owner's independent analysis, extensions and interpretation should be documented in subsequent commits. See `WORKSHOP.md` for the learning plan. Do not describe the starter benchmark as independently completed research.
+
+## Version 1.2: Classification Error Analysis
+
+### Objective
+Investigate misclassified biomedical samples and evaluate
+the effectiveness of threshold optimization at the
+individual sample level.
+
+### Findings
+
+| Sample | Malignancy Score | Default | Optimized |
+|---|---:|---|---|
+| 73 | 6.14% | False Negative | False Negative |
+| 190 | 31.45% | False Negative | Correct |
+| 205 | 49.16% | False Negative | Correct |
+| 455 | 50.92% | False Positive | False Positive |
+
+### Error Visualization
+
+![Classification Error Analysis](results/error_audit_scores.png)
+
+### Interpretation
+Threshold optimization recovered two previously
+misclassified malignant samples without introducing
+additional false positives on the existing holdout set.
+
+Sample 73 remained misclassified, motivating further
+investigation of biological feature distributions
+and model interpretability.
+
+### Limitations
+The analysis is exploratory and uses a previously
+examined holdout dataset. Model scores are not
+clinically calibrated risk estimates.
+
+This extension was developed with AI assistance
+and executed and reproduced by the repository owner.
+
+### Reproduce the Analysis
+
+Run: python error_analysis.py
+

@@ -1,0 +1,13 @@
+sample_index,feature,sample_value,malignant_train_mean,malignant_train_sd,z_vs_malignant_train,selected_outcome
+73,mean radius,13.800000,17.536765,3.290608,-1.135585,FN
+73,mean texture,15.790000,21.712882,3.857633,-1.535367,FN
+73,mean concavity,0.077890,0.161426,0.078135,-1.069126,FN
+73,mean concave points,0.050690,0.088832,0.035734,-1.067397,FN
+190,mean radius,14.220000,17.536765,3.290608,-1.007949,Correct
+190,mean texture,23.120000,21.712882,3.857633,0.364762,Correct
+190,mean concavity,0.198100,0.161426,0.078135,0.469363,Correct
+190,mean concave points,0.066180,0.088832,0.035734,-0.633911,Correct
+205,mean radius,15.120000,17.536765,3.290608,-0.734443,Correct
+205,mean texture,16.680000,21.712882,3.857633,-1.304655,Correct
+205,mean concavity,0.075500,0.161426,0.078135,-1.099714,Correct
+205,mean concave points,0.040790,0.088832,0.035734,-1.344448,Correct

@@ -1,0 +1,5 @@
+sample_index,actual,malignancy_score,default_prediction,default_outcome,selected_prediction,selected_outcome,changed
+73,1,0.061429,0,FN,0,FN,False
+190,1,0.314532,0,FN,1,Correct,True
+205,1,0.491610,0,FN,1,Correct,True
+455,0,0.509155,1,FP,1,FP,False
